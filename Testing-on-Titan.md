@@ -1,3 +1,5 @@
+### First shell: deploy and run NGE service endpoint
+
 ```
 # module load python
 # module load python-virtualenv
@@ -17,7 +19,8 @@
 (ve.panda_nge) # ./bin/panda_nge_server.py
 ```
 
-Second shell
+### Second shell: run client (this will be the panda side eventually)
+
 ```
 # source ve.panda_nge/bin/activate
 (ve.panda_nge) # cd radical.pilot/examples/misc
