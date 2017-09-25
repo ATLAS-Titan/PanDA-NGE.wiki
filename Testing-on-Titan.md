@@ -16,6 +16,7 @@
 (ve.panda_nge) # cd radical.pilot; git checkout experiment/panda_nge; pip install .; cd ..
 
 (ve.panda_nge) # pip install bottle
+(ve.panda_nge) # export LD_PRELOAD=/lib64/librt.so.1
 (ve.panda_nge) # ./bin/panda_nge_server.py
 ```
 
